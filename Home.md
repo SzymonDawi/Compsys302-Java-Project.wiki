@@ -6,9 +6,9 @@ The goal of this project was create an adventure based role playing type game si
 Below are links to pages describing how the system works, including a top-level view of the system as well as an in-depth analysis of the design. A list of the features implemented within the system, with reasons why we added them. And general discussions about our experience while developing the system. 
 ### Links:
 
-1. [System features](https://github.com/uoa-cs302/2019-Java-Group39/wiki/1.-System-features)
-2. [System Implementation](https://github.com/uoa-cs302/2019-Java-Group39/wiki/2.-System-Implementation)
-3. [Software Architecture](https://github.com/uoa-cs302/2019-Java-Group39/wiki/3.-Software-architecture)
-4. [Issues During Development](https://github.com/uoa-cs302/2019-Java-Group39/wiki/4.-Issues-during-development)
-5. [General Discussion](https://github.com/uoa-cs302/2019-Java-Group39/wiki/5.-General-discussion)
+1. [System features](https://github.com/SzymonDawi/Compsys302-Java-Project/wiki/1.-System-features)
+2. [System Implementation](https://github.com/SzymonDawi/Compsys302-Java-Project/wiki/2.-System-Implementation)
+3. [Software Architecture](https://github.com/SzymonDawi/Compsys302-Java-Project/wiki/3.-Software-architecture)
+4. [Issues During Development](https://github.com/SzymonDawi/Compsys302-Java-Project/wiki/4.-Issues-during-development)
+5. [General Discussion](https://github.com/SzymonDawi/Compsys302-Java-Project/wiki/5.-General-discussion)
 
